@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vscode
+.idea
+src-tauri/target
+src-tauri/gen
+src-tauri/.cargo
+*-check.log
+release-build.log
+models/
